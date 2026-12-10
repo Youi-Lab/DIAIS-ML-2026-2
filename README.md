@@ -77,7 +77,7 @@ https://us02web.zoom.us/rec/share/ucaIvIpEGWWdkOS6v-h3jjkM2tJUxi8me0pAxiLGDB1RBI
 Passcode: Ao@%2q@B
 
 
-## Clase martes 10 de diciembre (26)
+## Clase jueves 10 de diciembre (26)
 
 ## Clase martes 15 de diciembre (28)
 
