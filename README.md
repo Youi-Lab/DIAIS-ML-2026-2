@@ -76,14 +76,14 @@ https://us02web.zoom.us/rec/share/ucaIvIpEGWWdkOS6v-h3jjkM2tJUxi8me0pAxiLGDB1RBI
 
 Passcode: Ao@%2q@B
 
-## Clase jueves 12 de noviembre (26)
 
-## Clase martes 8 de diciembre (28)
+## Clase martes 10 de diciembre (26)
 
-## Clase martes 10 de diciembre (30)
+## Clase martes 15 de diciembre (28)
 
-## Clase martes 15 de diciembre (32)
+## Clase martes 7 de enero 2027 (30)
 
+## Clase martes 12 de enero 2027 (30)
 
 
 
