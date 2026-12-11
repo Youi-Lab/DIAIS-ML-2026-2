@@ -83,9 +83,9 @@ Enlace Q&A: https://docs.google.com/document/d/1o1IY_QdOvnRN5eL2anV0lQFtodqXNyMG
 
 ## Clase martes 15 de diciembre (28)
 
-## Clase martes 7 de enero 2027 (32)
+## Clase martes 7 de enero 2027 (30)
 
-## Clase martes 12 de enero 2027 (30)
+## Clase martes 12 de enero 2027 (32)
 
 
 
