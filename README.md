@@ -81,6 +81,11 @@ Passcode: Ao@%2q@B
 
 Enlace Q&A: https://docs.google.com/document/d/1o1IY_QdOvnRN5eL2anV0lQFtodqXNyMGQmbf1P-tdhg/edit?usp=sharing
 
+https://us02web.zoom.us/rec/share/62m2V247wZfGIBFtEHlYFK6ktR_NJJL12tHCy1WTFjmQsK4gO0qXFLJmiDhkQHcZ.0deYJ_6b_w7b7tsG
+
+Passcode: 3t$%Hk?M
+
+
 ## Clase martes 15 de diciembre (28)
 
 ## Clase martes 7 de enero 2027 (30)
